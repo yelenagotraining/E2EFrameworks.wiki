@@ -96,6 +96,59 @@ Then we are writing an async block:
    * Copy and paste it into a file
 > Using record and playback tool will teach you how to use selectors and how to interact with playwrightjs. 
 
+### Playwright JS debugging
+* For details you can visit [Playwright Inspector Page](https://playwright.dev/docs/inspector)
+* Playwright inspector can be used to debug the script. 
+* On Windows:
+- set environment variable PWDEBUG=1
+- in your code call page.Pause():
+`await page.pause();`
+- run your test with `node searchforzhitomir.js`
+- playwright inspector will open
+- you can click step over to debug the test. 
+
+### Playwright History
+Playwright start out as a tool called puppeteer. 
+[visit puppeteer page](https://github.com/puppeteer/puppeteer)
+Puppeteer was supported by google, now it's supported by microsoft.
+All the puppeteer code is now in playwright. 
+
+### Playwright Browser Interface
+#### Browser
+* in selenium we identify web driver object and then invoke browser from that web driver. 
+* Here in playwright it's a little different, here we invoke browser. Within browser we invoke page. 
+- Create browser.js file
+- Copy and paste following code into browser.js:
+```JavaScript
+const {firefox} = require('playwright');
+
+(async() => {
+
+  //inside this block
+
+  const browser = await firefox.launch({
+    headless:false,
+    slowMo:1000,
+    devtools: true
+  });
+  const context = await browser.newContext();
+  const page = await context.newPage();
+  //const page = await browser.newPage();
+
+  await page.goto("https://executeautomation.com");
+  await page.screenshot({path: `ea.png`})
+  await browser.close();
+})();
+```
+We can change browser option by adding parameters into the launch section. 
+
+#### Browser Context
+* Browser Context - context within existing open browser. Context of a browser is an incognito version of browser. 
+* multiple browser contexts can be opened. 
+
+Page and Frames
+
+
 
 
 
