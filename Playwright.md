@@ -42,6 +42,51 @@ Intercept which can be used to get performance details.
 ### Playwright installation
 * Playwright is easy to install: `npm i -D playwright`
 
+### To start a new project
+* Create a new directory
+* Open it in visual studio code
+* create a new file called package.json
+* Add following code:
+```
+{
+    "devDependencies": {
+        "playwright": "1.7.0"
+    }
+}
+```
+* run following command to install package:
+`npm install`
+- npm install will download all the necessary packages including drivers needed to interact with the browser
+```
+Downloading chromium v833159 - 90.1 Mb [====================] 100% 0.0s
+chromium v833159 downloaded to C:\Users\YelenaGouralnik\AppData\Local\ms-playwright\chromium-833159
+Downloading firefox v1221 - 75.4 Mb [=================   ] 84% 3.6s
+```
+* Add a file called SimpleTest.js
+First line of code is:
+`const {chromium} = require('playwright');`
+If you control clikc on 'playwright' you'll see all the imports 
+
+Then we are writing an async block:
+```JavaScript
+(async() => {
+
+  //inside this block
+  const browser = await chromium.launch({
+    headless:false
+  });
+  const page = await browser.newPage();
+  await page.goto("https://executeautomation.com");
+  await page.screenshot({path: `ea.png`})
+  await browser.close();
+})();
+```
+
+* As you can see there are a lot of awaits in here. Every action is starts with an Await statement which means, by default, we will wait until something happens. 
+
+
+
+
 
 
 
