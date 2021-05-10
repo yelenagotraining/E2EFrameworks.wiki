@@ -228,9 +228,21 @@ const iPhone = devices['iPhone 11 Pro Max'];
 create a new file
 Page and Frames
 
+### Selectors
+> Selectors are the heart and soul of UI automation testing tools, the easier it is to identify a control, the better it will be for test automation engineers to work with.
 
+If playwright is extended by any other tools, such as codeceptJS, it will be easier to use playwright mechanism to identify controls. 
+Playwright uses CSS Selectors by default.
+![https://github.com/yelenagotraining/E2EFrameworks/blob/main/SelectorCSSEngine.PNG](https://github.com/yelenagotraining/E2EFrameworks/blob/main/SelectorCSSEngine.PNG) 
+Xpath
+![https://github.com/yelenagotraining/E2EFrameworks/blob/main/SelectorsXpathEngine.PNG](https://github.com/yelenagotraining/E2EFrameworks/blob/main/SelectorsXpathEngine.PNG)
 
-
+Text
+![https://github.com/yelenagotraining/E2EFrameworks/blob/main/SelectorsTextEngine.PNG](https://github.com/yelenagotraining/E2EFrameworks/blob/main/SelectorsTextEngine.PNG)
+Id
+Name
+If a selector starts with either // or .. then the engine consider them as Xpaths. 
+Shadow DOMs are supported by default in playwright using css:light engine
 
 
 
