@@ -244,6 +244,14 @@ Name
 If a selector starts with either // or .. then the engine consider them as Xpaths. 
 Shadow DOMs are supported by default in playwright using css:light engine
 
+#### Record playback of sample page
+`npx playwright codegen http://eaapp.somee.com/`
+* Record login
+* Look at the selectors. 
+
+#### Working with different operation on controls
+> While selectors are used to identify the UI elements from DOM, and the operation are the next hing we need to perform on the UI elements. 
+
 
 
 
