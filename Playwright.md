@@ -30,6 +30,9 @@ What does playwright have?
 Auto wait that can span scenarios and pages. 
 Intercept which can be used to get performance details. 
 
+![](https://github.com/yelenagotraining/E2EFrameworks/blob/30e3b131fd704d0f461b42bf1c7835c11816f8bf/Playwright.png)
+
+
 
 
 
