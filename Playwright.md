@@ -65,7 +65,7 @@ Downloading firefox v1221 - 75.4 Mb [=================   ] 84% 3.6s
 * Add a file called SimpleTest.js
 First line of code is:
 `const {chromium} = require('playwright');`
-If you control clikc on 'playwright' you'll see all the imports 
+If you control click on 'playwright' you'll see all the imports 
 
 Then we are writing an async block:
 ```JavaScript
@@ -83,6 +83,21 @@ Then we are writing an async block:
 ```
 
 * As you can see there are a lot of awaits in here. Every action is starts with an Await statement which means, by default, we will wait until something happens. 
+* Also, you can see the headless is set to false. Which means once we run this test, a browser will open
+   * Setting this to true, will leave the browser closed
+* To run the test type: 
+`node simpletest.js`
+
+### Working with Playwright CLI
+* Many automation tools have record and playback, playwright has sort of an R and P tool, which is called Playwright CLI. 
+* Details can be found on [https://playwright.dev/docs/cli/](https://playwright.dev/docs/cli/)
+* on the command line type `npx playwright codegen wikipedia.org`
+   * This will open a recorder which will record all your actions
+   * Copy and paste it into a file
+> Using record and playback tool will teach you how to use selectors and how to interact with playwrightjs. 
+
+
+
 
 
 
