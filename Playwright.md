@@ -146,6 +146,86 @@ We can change browser option by adding parameters into the launch section.
 * Browser Context - context within existing open browser. Context of a browser is an incognito version of browser. 
 * multiple browser contexts can be opened. 
 
+```JavaScript
+const {firefox} = require('playwright');
+
+(async() => {
+
+  //inside this block
+
+  const browser = await firefox.launch({
+    headless:false,
+  //  slowMo:1000,
+  //  devtools: true
+  });
+  const context = await browser.newContext();
+  
+  const context1 = await browser.newContext();
+  const pageOne = await context1.newPage();
+  await pageOne.goto("https://executeautomation.com");
+  //await pageOne.screenshot({path: `ea.pngOne`});
+
+  const page = await context.newPage();
+  //const page = await browser.newPage();
+
+  await page.goto("https://executeautomation.com");
+  await page.screenshot({path: `ea.png`});
+  
+  await context.close();
+  await context1.close();
+
+  await browser.close();
+})();
+```
+#### Recording integratedtm carrier login. 
+`npx playwright codegen https://uat.integratedtm.dev/login`
+
+* Modifying script to run as cellphone immulator
+```JavaScript
+const { chromium, devices } = require('playwright');
+const iPhone = devices['iPhone 11 Pro Max'];
+(async () => {
+  const browser = await chromium.launch({
+    headless: false
+  });
+  const context = await browser.newContext({
+      ...iPhone,
+      permissions:['geolocation'],
+      geolocation: {"longitude": 48.858455, "latitude": 2.294474},
+    }
+
+  );
+  // Open new page
+  const page = await context.newPage(
+
+  );
+  // Go to https://uat.integratedtm.dev/login
+  await page.goto('https://uat.integratedtm.dev/login');
+  // Click input[name="undefined"]
+  await page.click('input[name="undefined"]');
+  // Click input[name="undefined"]
+  await page.click('input[name="undefined"]');
+  // Fill input[name="undefined"]
+  await page.fill('input[name="undefined"]', 'xxxxx@yopmail.com');
+  // Press Tab
+  await page.press('input[name="undefined"]', 'Tab');
+  // Click input[type="password"]
+  await page.click('input[type="password"]');
+  // Fill input[type="password"]
+  await page.fill('input[type="password"]', 'xxxxxxx');
+  // Click button:has-text("Sign in")
+  await Promise.all([
+    page.waitForNavigation(/*{ url: 'https://uat.integratedtm.dev/carriers/admin-home' }*/),
+    page.click('button:has-text("Sign in")')
+  ]);
+  // Click text=Shipping4 >> :nth-match(span, 2)
+  await page.click('text=Shipping4 >> :nth-match(span, 2)');
+  // ---------------------
+  await context.close();
+  await browser.close();
+})();
+```
+create a new file
 Page and Frames
 
 
