@@ -16,6 +16,7 @@ E2E automation framework that contains improvements that other framework are try
 * CI/CD support out of the box, Docker or any modern platform integration
 * Open source or open source to a certain degree
 
+
 ### Playwright
 Node library which provides a high-level API to control Chrome, Firefox, and Webkit with a single API. 
 
@@ -34,6 +35,12 @@ Intercept which can be used to get performance details.
 
 #### Selenium vs Playwright
 ![](https://raw.githubusercontent.com/yelenagotraining/E2EFrameworks/main/PlaywrightSelenium.PNG)
+
+### System Requirements
+* NodeJS
+
+### Playwright installation
+* Playwright is easy to install: `npm i -D playwright`
 
 
 
