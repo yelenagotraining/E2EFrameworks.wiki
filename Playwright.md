@@ -250,7 +250,90 @@ Shadow DOMs are supported by default in playwright using css:light engine
 * Look at the selectors. 
 
 #### Working with different operation on controls
-> While selectors are used to identify the UI elements from DOM, and the operation are the next hing we need to perform on the UI elements. 
+> While selectors are used to identify the UI elements from DOM, and the operation are the next thing we need to perform on the UI elements. 
+
+> The most common operation we do in any UI elements are:
+* Type (Fill in playwright)
+* Click
+* Hover
+* Check/Option
+> Playwright element selector reference:
+[https://playwright.dev/docs/selectors/?_highlight=selec#quick-guide](https://playwright.dev/docs/selectors/?_highlight=selec#quick-guide)
+> Control Playground to experiment with operations
+
+[https://demowf.aspnetawesome.com/](https://demowf.aspnetawesome.com/)
+
+#### Playwright Autowait
+> Playwright has automatic waiting in place, which checks most of the boxes for you to explicitly wat for an event to happen. 
+Playwright calls this Actionability checks. Playwright does a range of actionability checks on the elements before performing certain actions. 
+* If an element takes extra long to load we can: `await page.waitForSelector('text="EmployeeList"')`
+* Timeout on page level:
+```JavaScript
+ const browser = await chromium.launch({
+    headless: false,
+    timeout: 40000
+  });
+```
+await page.waitForFunction()
+
+#### Playwright Test Runner
+* Installation: `npm i -D @playwright/test`
+* Create a folder called testrunner
+* Create a file testrunner.spec.ts
+```JavaScript
+import {it, describe, expect} from "@playwright/test"
+
+it("first test for simple demo", ()=> {
+    console.log("hello test");
+})
+```
+* to run all the tests: change to a directory where test are, run `npx folio`, in the command line you'll se a message: 'Running 1 test using 1 worker'
+* Add another it block:
+
+If you just type npx folio, it will run the test against all four browsers
+* Add another it block:
+```JavaScript
+it("Validate user can login as customer admin", async ({context}) => {
+    var page = await context.newPage();
+    await page.goto("http://www.neowin.net");
+
+})
+```
+* Run npx folio again:
+   - You will see 'Running 4 tests using 4 workers' because by default test runs against all browsers
+* if you run `npx folio testrunner\testrunnerdemo.spec.ts --param browserName=firefox
+   - You will only see two workers because you sepcified a browser. 
+
+#### So what is folio?
+A customizable test framework to build your own test frameworks. Foundation for the playwright test runner. 
+Folio is based on the concept of the test fixtures. 
+Test fixtures are used to establish environment for each test, giving the test just enough, and no more than that. 
+
+### Inline fixture
+```JavaScript
+import {folio} from '@playwright/test'
+
+const fixtures = folio.extend();
+
+fixtures.browserOptions.override(async({}, run) => {
+    await run({
+        headless: false
+    });
+});
+const {it} = fixtures.build();
+
+it("run the bsic test", async ({context}) => {
+    var page = await context.newPage();
+    await page.goto("https://neowin.net")
+
+})
+```
+* To run: cd to where test is
+ - `npx folio .\inlinefixture.spec.ts`
+
+
+
+
 
 
 
