@@ -338,8 +338,22 @@ await browser.stopTracing();
 #### Running a test command line with browser and headless as parameter
 `npx folio LoginTest.spec.ts --param browserName=Chrome headful
 
+#### Video Capture
+* In playwright, video capture comes in two formats on context level or on page level.
+* Context Level
+```JavaScript 
+ const context = await browser.newContext({
+      ...iPhone,
+      permissions:['geolocation'],
+      geolocation: {"longitude": 48.858455, "latitude": 2.294474},
+      recordVideo: {dir: "./recordings"},
+     //if page supports dark mode
+    
+    }
 
+  );
 
+```
 
 
 
