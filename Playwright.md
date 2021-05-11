@@ -331,11 +331,12 @@ it("run the bsic test", async ({context}) => {
 * To run: cd to where test is
  - `npx folio .\inlinefixture.spec.ts`
 
-
-
-
-
-
+#### Tracing - generates performance tracing
+await browser.startTracing(page, {path:`trace.json`, screenshots:true});
+Before browser closes
+await browser.stopTracing();
+#### Running a test command line with browser and headless as parameter
+`npx folio LoginTest.spec.ts --param browserName=Chrome headful
 
 
 
