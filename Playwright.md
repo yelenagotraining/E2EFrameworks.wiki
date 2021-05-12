@@ -1,7 +1,10 @@
-Welcome to the E2EFrameworks wiki!
 ![](https://github.com/yelenagotraining/E2EFrameworks/blob/main/CurrentPyramid.png)
-Playwright
-E2E automation framework that contains improvements that other framework are trying to achieve. 
+
+#### Fixing issue above
+[Automation Test Strategy](https://github.com/yelenagotraining/TestAutomationStrategy#what-is-test-strategy)
+
+### Playwright
+E2E automation framework that contains improvements that other frameworks are trying to achieve. 
 
 ### Test Automation Tools and Principals.. in general
 * Support Modern Web Browsers and Platforms
