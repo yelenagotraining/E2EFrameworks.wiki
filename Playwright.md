@@ -1,5 +1,5 @@
 Welcome to the E2EFrameworks wiki!
-
+![](https://github.com/yelenagotraining/E2EFrameworks/blob/main/CurrentPyramid.png)
 Playwright
 E2E automation framework that contains improvements that other framework are trying to achieve. 
 
@@ -346,8 +346,10 @@ await browser.stopTracing();
       ...iPhone,
       permissions:['geolocation'],
       geolocation: {"longitude": 48.858455, "latitude": 2.294474},
-      recordVideo: {dir: "./recordings"},
-     //if page supports dark mode
+      recordVideo: {dir: "./recordings",
+
+},
+     
     
     }
 
