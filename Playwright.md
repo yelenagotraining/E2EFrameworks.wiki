@@ -359,7 +359,8 @@ await browser.stopTracing();
   );
 
 ```
-
+#### Install test json server
+`npm install -g json-server
 
 
 
