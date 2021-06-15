@@ -1,3 +1,5 @@
+### To block certain reources like popups:
+```JS
 const miniAdsDb= [
    'https://pagetoblock.com',
    'https://anotherpagetoblock.com'
@@ -12,3 +14,4 @@ else {
    route.continue();
 }
 });
+```
