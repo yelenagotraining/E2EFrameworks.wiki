@@ -9,6 +9,10 @@
 * `npx codeceptjs init`
 * `npx codeceptjs run`
 * `npx codeceptjs gherkin:init`
+* configure page object models (page object model wiki page)
+* configure reporting
+* configure timing
+
 
 - To generate step defintion file for uncovered feature files
 * `npx codeceptjs gherkin:snippets`
