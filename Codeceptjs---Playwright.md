@@ -7,7 +7,9 @@
 * `npm init -y`
 * `npm install codeceptjs playwright --save-dev`
 * `npx codeceptjs init`
+* `npx codeceptjs run`
 * `npx codeceptjs gherkin:init`
+
 - To generate step defintion file for uncovered feature files
 * `npx codeceptjs gherkin:snippets`
 or 
