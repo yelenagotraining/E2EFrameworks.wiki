@@ -9,7 +9,9 @@
 * `npx codeceptjs init`
 * `npx codeceptjs run`
 * `npx codeceptjs gherkin:init`
-* configure page object models (page object model wiki page)
+### Going over the codecept.conf.js file
+
+* configure page object models [https://github.com/yelenagotraining/E2EFrameworks/wiki/CodeceptJS---Page-Object-Models]( Page Object Models Page)
 * configure reporting
 * configure timing
 
