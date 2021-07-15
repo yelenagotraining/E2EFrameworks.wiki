@@ -11,7 +11,7 @@
 - To generate step defintion file for uncovered feature files
 * `npx codeceptjs gherkin:snippets`
 or 
-`npx codeceptjs gherkin:snippets --feature ./features/basic.feature --path ./step_definitions/basic.steps.js`
+-`npx codeceptjs gherkin:snippets --feature ./features/basic.feature --path ./step_definitions/basic.steps.js`
 
 #### Link to codeceptjs BDD explanation
 [https://oshomo.oforomeh.com/articles/2020/03/bdd-with-codeceptjs](https://oshomo.oforomeh.com/articles/2020/03/bdd-with-codeceptjs)
