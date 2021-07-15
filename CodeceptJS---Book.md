@@ -1,0 +1,1 @@
+[Codecept JS Book](https://github.com/yelenagotraining/E2EFrameworks/blob/main/codeceptjs%20(1).pdf)
