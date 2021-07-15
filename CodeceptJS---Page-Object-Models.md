@@ -21,5 +21,16 @@ module.exports = {
 
 }
 ```
+* Inside the codecept.conf.js, in the include section, add the page object file:
+```JavaScript
+  include: {
+    I: './steps_file.js',
+    LoginPageObjects: './pages/LoginPageObject.js'
+  },
+```
+* inside your script, you can just call:
+```JavaScript
+I.Click(LoginPageObjects.selectCarrierButton);
+```
 __
 
