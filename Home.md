@@ -6,3 +6,7 @@ Welcome to the E2EFrameworks wiki!
  - Reporting
 
 - adding new UI Script
+
+### Session Two Data and Execution Framework
+### Session Three Grabbing 
+[codecept playwright grabbers](https://codecept.io/playwright/#grabbers)
