@@ -11,7 +11,10 @@
 * `npx codeceptjs gherkin:init`
 ### Going over the codecept.conf.js file
 
-* configure page object models [https://github.com/yelenagotraining/E2EFrameworks/wiki/CodeceptJS---Page-Object-Models]( Page Object Models Page)
+* configure page object models 
+[PageObjectModel](https://github.com/yelenagotraining/E2EFrameworks/wiki/CodeceptJS---Page-Object-Models)
+* generate a new test
+`npx codeceptjs gt`
 * configure reporting
 * configure timing
 
